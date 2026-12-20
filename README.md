@@ -1,4 +1,12 @@
-# Archi-Portfolio-House-A
-https://blooming813.github.io/Archi-Portfolio-House-A/
+# Archi DB
 
-This is my first architectural design portfolio, featuring a practical approach to House A based on zoning bylaws, building codes, and environmental design principles.
+반응형 건축 포트폴리오 웹사이트입니다.
+
+## 구성
+
+- `index.html`: 소개, 프로젝트 목록, 프로젝트별 과정과 연락처
+- `style.css`: 반응형 레이아웃과 스타일
+- `script.js`: 모바일 메뉴와 프로젝트 메뉴 펼침 동작
+- `images/`: 프로젝트 이미지를 넣는 폴더
+
+각 프로젝트 페이지의 이미지 영역은 자리 표시자로 비워 두었습니다. 이미지를 추가할 때 `images/` 안에 프로젝트별 하위 폴더를 만들고 해당 영역을 이미지 경로로 바꾸면 됩니다. 연락처와 소셜 링크(`#`)는 실제 정보로 교체해 주세요.

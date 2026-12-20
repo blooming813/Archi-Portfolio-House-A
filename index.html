@@ -3,246 +3,238 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f7f7f4">
-    <meta name="description" content="House A — 대지와 일상의 관계를 탐구하는 주거 건축 포트폴리오.">
-    <title>House A — 건축 포트폴리오</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f7f7f4'/%3E%3Ctext x='8' y='48' font-family='sans-serif' font-size='46' fill='%23232520'%3EH%3C/text%3E%3C/svg%3E">
+    <meta name="theme-color" content="#f5f4f0">
+    <meta name="description" content="Archi DB — 사람과 장소의 관계를 살피고 오래 머무는 공간을 설계하는 건축 포트폴리오.">
+    <title>Archi DB — 건축 포트폴리오</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f5f4f0'/%3E%3Ctext x='7' y='45' font-family='sans-serif' font-size='22' fill='%23252720'%3EDB%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
     <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="House A 홈">HA<span>.</span></a>
-      <a class="header-link" href="#approach">프로젝트 노트 <span aria-hidden="true">↘</span></a>
+      <a class="wordmark" href="#top" aria-label="Archi DB 홈">Archi <span>DB</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-toggle-label">메뉴</span>
+        <span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="primary-navigation" id="primary-navigation" aria-label="주 메뉴">
+        <a class="nav-link" href="#about">About me</a>
+        <div class="nav-group">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="house-menu">House <span aria-hidden="true">⌄</span></button>
+          <div class="sub-menu" id="house-menu">
+            <a href="#house-a">House A</a>
+            <a href="#house-b">House B</a>
+          </div>
+        </div>
+        <div class="nav-group">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="commercial-menu">Commercial <span aria-hidden="true">⌄</span></button>
+          <div class="sub-menu" id="commercial-menu">
+            <a href="#commercial-a">Commercial A</a>
+            <a href="#commercial-b">Commercial B</a>
+          </div>
+        </div>
+        <div class="nav-group">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="public-menu">Public <span aria-hidden="true">⌄</span></button>
+          <div class="sub-menu" id="public-menu">
+            <a href="#public-a">Public A</a>
+            <a href="#public-b">Public B</a>
+          </div>
+        </div>
+      </nav>
     </header>
 
-    <main id="top">
-      <section class="intro" aria-labelledby="project-title">
-        <p class="eyebrow"><span class="status-dot"></span> 주거 건축 · 개인 프로젝트 · 2024</p>
-        <h1 id="project-title">House <span>A</span></h1>
-        <div class="intro-bottom">
-          <p class="intro-copy">빛과 마당, 그리고 일상의 흐름을 담아낸<br class="desktop-break"> 작은 집에 대한 건축적 제안.</p>
-          <p class="location">대한민국, 서울<br>37°33′ N · 126°59′ E</p>
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> ARCHITECTURE · SPACE · PEOPLE</p>
+          <h1 id="hero-title">사람과 장소,<br>그 사이의 <em>공간.</em></h1>
+          <div class="hero-bottom">
+            <p>건축은 삶을 담는 그릇이자<br>장소의 가능성을 발견하는 일입니다.</p>
+            <a class="text-link" href="#about">작업 소개 <span aria-hidden="true">↘</span></a>
+          </div>
+        </div>
+        <div class="image-placeholder hero-image" role="img" aria-label="대표 건축 사진을 추가할 이미지 자리">
+          <span class="placeholder-label">대표 건축 사진을 추가해 주세요</span>
+          <span class="image-index">01 / ARCHITECTURE</span>
+        </div>
+        <p class="hero-caption">공간은 그곳에 머무는 사람의 일상으로 완성됩니다.</p>
+      </section>
+
+      <section class="about-section section-shell" id="about" aria-labelledby="about-title">
+        <div class="section-kicker">
+          <p class="eyebrow">01 / ABOUT ME</p>
+          <span class="section-index">생각과 태도</span>
+        </div>
+        <div class="about-content">
+          <h2 id="about-title">오래 머물고 싶은<br><em>장소를 고민합니다.</em></h2>
+          <div class="about-copy">
+            <p>좋은 건축은 대지의 조건과 그곳에서 살아갈 사람의 이야기를 함께 읽는 데서 시작한다고 생각합니다. 빛과 바람, 주변의 풍경을 세심하게 살피고, 일상의 움직임이 자연스럽게 이어지는 공간을 만듭니다.</p>
+            <p>유행보다 장소의 맥락을, 형태보다 그 안에서 펼쳐질 삶을 먼저 생각합니다. 기획부터 완공까지 모든 과정에 질문을 놓지 않고, 시간이 흐를수록 더 편안해지는 건축을 지향합니다.</p>
+            <a class="text-link" href="#contact">함께 이야기 나누기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="image-placeholder about-image" role="img" aria-label="건축 철학을 보여주는 사진을 추가할 이미지 자리">
+          <span class="placeholder-label">건축 철학을 보여주는 사진을 추가해 주세요</span>
+          <span class="image-index">02 / PROCESS</span>
         </div>
       </section>
 
-      <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
-        <div class="section-heading">
+      <section class="portfolio-section section-shell" id="portfolio" aria-labelledby="portfolio-title">
+        <div class="section-kicker">
           <div>
-            <p class="eyebrow">01 / DRAWINGS</p>
-            <h2 id="gallery-title">설계 도면</h2>
+            <p class="eyebrow">02 / SELECTED WORKS</p>
+            <h2 id="portfolio-title">프로젝트</h2>
           </div>
-          <p class="hint">도면을 선택하면 크게 볼 수 있습니다 <span aria-hidden="true">↗</span></p>
+          <p class="section-note">다양한 장소와 쓰임을 살펴본<br>건축 프로젝트를 소개합니다.</p>
         </div>
 
-        <div class="gallery-grid">
-          <figure class="drawing-card drawing-card--site">
-            <a class="drawing-link" href="#site-plan-view" aria-label="배치도 크게 보기">
-              <svg class="drawing drawing--site" viewBox="0 0 900 600" role="img" aria-labelledby="site-title">
-                <title id="site-title">House A 대지 배치도</title>
-                <rect width="900" height="600" fill="#eeeee9"/>
-                <path class="site-road" d="M0 500H900"/>
-                <path class="site-line" d="M125 86H760V486H125Z"/>
-                <path class="site-setback" d="M180 140H705V435H180Z"/>
-                <path class="site-house" d="M300 202H585V374H300Z"/>
-                <path class="site-courtyard" d="M472 202H585V316H472Z"/>
-                <path class="site-path" d="M410 374V430H500V486"/>
-                <path class="site-path" d="M472 316H420V260H300"/>
-                <g class="tree">
-                  <circle cx="229" cy="210" r="25"/><circle cx="229" cy="210" r="13"/>
-                  <circle cx="657" cy="205" r="22"/><circle cx="657" cy="205" r="11"/>
-                  <circle cx="660" cy="365" r="28"/><circle cx="660" cy="365" r="14"/>
-                  <circle cx="236" cy="380" r="19"/><circle cx="236" cy="380" r="9"/>
-                </g>
-                <g class="fine-line">
-                  <path d="M125 520H760M125 512V528M760 512V528"/>
-                  <path d="M95 86V486M87 86H103M87 486H103"/>
-                  <path d="M300 178V194M585 178V194M300 186H585"/>
-                </g>
-                <g class="plan-label">
-                  <text x="400" y="286">HOUSE A</text>
-                  <text x="508" y="266">COURT</text>
-                  <text x="421" y="550">대지 경계 · 18.0 m</text>
-                  <text x="48" y="302" transform="rotate(-90 48 302)">24.0 m</text>
-                  <text x="708" y="147">북</text>
-                  <path d="M720 164V119M714 127L720 119L726 127"/>
-                </g>
-              </svg>
-              <span class="zoom-indicator" aria-hidden="true">↗</span>
+        <section class="project-category" id="house" aria-labelledby="house-title">
+          <div class="category-heading"><h3 id="house-title">House</h3><span>주거 공간</span></div>
+          <div class="project-grid">
+            <a class="project-card" href="#house-a">
+              <span class="image-placeholder project-image" role="img" aria-label="House A 프로젝트 사진 자리"><span class="placeholder-label">이미지 추가 예정</span></span>
+              <span class="project-card-meta"><strong>House A</strong><span>단독주택 · 2024</span></span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
             </a>
-            <figcaption><span>배치도</span><span class="caption-meta">SITE PLAN · 1:200</span></figcaption>
-          </figure>
+            <a class="project-card" href="#house-b">
+              <span class="image-placeholder project-image" role="img" aria-label="House B 프로젝트 사진 자리"><span class="placeholder-label">이미지 추가 예정</span></span>
+              <span class="project-card-meta"><strong>House B</strong><span>주거 공간 · 프로젝트 정보 추가 예정</span></span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </section>
 
-          <figure class="drawing-card drawing-card--floor">
-            <a class="drawing-link" href="#floor-plan-view" aria-label="1층 평면도 크게 보기">
-              <svg class="drawing drawing--floor" viewBox="0 0 900 600" role="img" aria-labelledby="floor-title">
-                <title id="floor-title">House A 1층 평면도</title>
-                <rect width="900" height="600" fill="#f1f0ec"/>
-                <path class="floor-outline" d="M158 117H741V480H158Z"/>
-                <path class="floor-wall" d="M158 117H741V480H158Z"/>
-                <path class="floor-wall" d="M500 117V480M158 342H500M500 308H741"/>
-                <path class="floor-wall-light" d="M340 117V342M500 205H741M615 308V480"/>
-                <path class="floor-opening" d="M340 117V169M340 210V256M500 252V294M615 308V354M232 342H284M658 480H704M158 220H158"/>
-                <path class="floor-window" d="M370 117H465M528 117H593M158 244V310M741 157V258M206 480H306"/>
-                <rect class="floor-furniture" x="202" y="160" width="100" height="78" rx="3"/>
-                <path class="floor-furniture-line" d="M202 198H302M220 160V180M284 160V180"/>
-                <rect class="floor-furniture" x="371" y="242" width="88" height="56" rx="2"/>
-                <path class="floor-furniture-line" d="M371 260H459M388 242V260M442 242V260"/>
-                <rect class="floor-furniture" x="549" y="149" width="65" height="31"/>
-                <path class="floor-furniture-line" d="M557 180V190M606 180V190"/>
-                <rect class="floor-furniture" x="653" y="347" width="54" height="88" rx="2"/>
-                <path class="floor-furniture-line" d="M653 391H707"/>
-                <path class="floor-furniture-line" d="M211 378H360M211 396H360M211 414H360M211 432H360"/>
-                <path class="floor-door" d="M500 205A47 47 0 0 1 547 252M340 169A41 41 0 0 1 381 210M615 354A46 46 0 0 0 661 308"/>
-                <g class="plan-label">
-                  <text x="227" y="277">거실</text><text x="381" y="326">다이닝</text>
-                  <text x="529" y="237">주방</text><text x="648" y="291">마당</text>
-                  <text x="185" y="458">침실</text><text x="546" y="438">욕실</text>
-                  <text x="765" y="300">N</text>
-                </g>
-                <path class="north-arrow" d="M778 277V241M772 250L778 241L784 250"/>
-              </svg>
-              <span class="zoom-indicator" aria-hidden="true">↗</span>
+        <section class="project-category" id="commercial" aria-labelledby="commercial-title">
+          <div class="category-heading"><h3 id="commercial-title">Commercial</h3><span>상업 공간</span></div>
+          <div class="project-grid">
+            <a class="project-card" href="#commercial-a">
+              <span class="image-placeholder project-image" role="img" aria-label="Commercial A 프로젝트 사진 자리"><span class="placeholder-label">이미지 추가 예정</span></span>
+              <span class="project-card-meta"><strong>Commercial A</strong><span>상업 공간 · 프로젝트 정보 추가 예정</span></span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
             </a>
-            <figcaption><span>1층 평면도</span><span class="caption-meta">FLOOR PLAN · 1:100</span></figcaption>
-          </figure>
+            <a class="project-card" href="#commercial-b">
+              <span class="image-placeholder project-image" role="img" aria-label="Commercial B 프로젝트 사진 자리"><span class="placeholder-label">이미지 추가 예정</span></span>
+              <span class="project-card-meta"><strong>Commercial B</strong><span>상업 공간 · 프로젝트 정보 추가 예정</span></span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </section>
 
-          <figure class="drawing-card drawing-card--view">
-            <a class="drawing-link" href="#perspective-view" aria-label="남서측 투시도 크게 보기">
-              <svg class="drawing drawing--view" viewBox="0 0 1200 660" role="img" aria-labelledby="view-title">
-                <title id="view-title">House A 남서측 외관 투시도</title>
-                <rect width="1200" height="660" fill="#ecece7"/>
-                <circle cx="955" cy="112" r="43" fill="#e0ded6"/>
-                <path d="M0 448Q210 424 426 448T850 446T1200 442V660H0Z" fill="#e4e4dd"/>
-                <path d="M160 465L467 263L845 337L538 542Z" fill="#d4d2c9"/>
-                <path d="M467 263L467 441L538 542V357Z" fill="#c6c4ba"/>
-                <path d="M467 263L845 337V508L538 542V357Z" fill="#f8f8f5"/>
-                <path d="M467 263L758 300L758 354L467 316Z" fill="#d9d8d1"/>
-                <path d="M467 263L845 337L845 376L467 302Z" fill="#fbfbf8"/>
-                <path d="M594 316L748 346V463L594 478Z" fill="#a9b0a7"/>
-                <path d="M610 330L733 354V445L610 457Z" fill="#c8d0c8"/>
-                <path d="M672 342V451" stroke="#f8f8f5" stroke-width="5"/>
-                <path d="M467 316L538 357V542L467 441Z" fill="#f3f2ed"/>
-                <path d="M500 369H533V419H500Z" fill="#c6cbc4"/>
-                <path d="M160 465L467 263L467 282L160 486Z" fill="#bcbab1"/>
-                <path d="M467 263L845 337V355L467 282Z" fill="#e6e5df"/>
-                <path d="M518 542L845 508V518L538 552Z" fill="#bcbab1"/>
-                <path d="M845 337L889 358V493L845 508Z" fill="#deddd6"/>
-                <path d="M538 552L845 518" stroke="#aaa99f" stroke-width="3"/>
-                <path d="M0 530Q178 513 325 529T614 530" fill="none" stroke="#c2c2b9" stroke-width="2"/>
-                <g fill="#b6baae">
-                  <circle cx="280" cy="407" r="32"/><circle cx="324" cy="418" r="25"/>
-                  <circle cx="917" cy="385" r="37"/><circle cx="962" cy="403" r="29"/>
-                </g>
-                <g stroke="#aaa99f" stroke-width="3">
-                  <path d="M280 436V487M324 441V479M917 418V470M962 429V469"/>
-                </g>
-                <path d="M538 357L594 316" stroke="#a9a89f" stroke-width="2"/>
-              </svg>
-              <span class="zoom-indicator" aria-hidden="true">↗</span>
+        <section class="project-category" id="public" aria-labelledby="public-title">
+          <div class="category-heading"><h3 id="public-title">Public</h3><span>공공 공간</span></div>
+          <div class="project-grid">
+            <a class="project-card" href="#public-a">
+              <span class="image-placeholder project-image" role="img" aria-label="Public A 프로젝트 사진 자리"><span class="placeholder-label">이미지 추가 예정</span></span>
+              <span class="project-card-meta"><strong>Public A</strong><span>공공 공간 · 프로젝트 정보 추가 예정</span></span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
             </a>
-            <figcaption><span>남서측 투시도</span><span class="caption-meta">PERSPECTIVE · EXTERIOR</span></figcaption>
-          </figure>
-        </div>
+            <a class="project-card" href="#public-b">
+              <span class="image-placeholder project-image" role="img" aria-label="Public B 프로젝트 사진 자리"><span class="placeholder-label">이미지 추가 예정</span></span>
+              <span class="project-card-meta"><strong>Public B</strong><span>공공 공간 · 프로젝트 정보 추가 예정</span></span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </section>
       </section>
 
-      <section class="approach-section" id="approach" aria-labelledby="approach-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">02 / DESIGN APPROACH</p>
-            <h2 id="approach-title">설계의 기준</h2>
+      <section class="project-details section-shell" aria-label="프로젝트 상세 콘텐츠">
+        <div class="section-kicker">
+          <div><p class="eyebrow">03 / PROJECT JOURNAL</p><h2>프로젝트 기록</h2></div>
+          <p class="section-note">각 프로젝트의 과정을 순서대로 기록합니다.<br>글과 사진을 원하는 내용으로 채워 주세요.</p>
+        </div>
+
+        <article class="project-detail" id="house-a" aria-labelledby="house-a-title">
+          <div class="detail-heading"><div><p class="eyebrow">HOUSE · 2024</p><h3 id="house-a-title">House A</h3></div><p>단독주택 · 프로젝트 설명을 입력해 주세요.</p></div>
+          <div class="stage-grid">
+            <section class="stage-card"><span>01</span><h4>기획</h4><div class="image-placeholder stage-image" role="img" aria-label="House A 기획 이미지 자리"><span class="placeholder-label">기획 이미지</span></div><p>프로젝트의 배경과 기획 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>02</span><h4>디자인</h4><div class="image-placeholder stage-image" role="img" aria-label="House A 디자인 이미지 자리"><span class="placeholder-label">디자인 이미지</span></div><p>디자인 의도와 공간 콘셉트를 입력해 주세요.</p></section>
+            <section class="stage-card"><span>03</span><h4>설계</h4><div class="image-placeholder stage-image" role="img" aria-label="House A 설계 이미지 자리"><span class="placeholder-label">설계 이미지</span></div><p>설계 내용과 주요 도면 정보를 입력해 주세요.</p></section>
+            <section class="stage-card"><span>04</span><h4>시공</h4><div class="image-placeholder stage-image" role="img" aria-label="House A 시공 이미지 자리"><span class="placeholder-label">시공 이미지</span></div><p>시공 과정과 현장 기록을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>05</span><h4>완공</h4><div class="image-placeholder stage-image" role="img" aria-label="House A 완공 이미지 자리"><span class="placeholder-label">완공 이미지</span></div><p>완공 결과와 프로젝트 이야기를 입력해 주세요.</p></section>
           </div>
-          <p class="hint">대지의 조건에서 시작해<br>오래 지속될 공간을 고민합니다.</p>
-        </div>
-        <div class="approach-grid">
-          <article class="approach-card">
-            <span class="card-number">A — 01</span>
-            <h3>조닝과 배치</h3>
-            <p>도로와 인접 대지의 조건을 바탕으로 건축 가능 영역을 먼저 설정했습니다. 공용 공간은 남향으로 열어 채광을 확보하고, 사적인 공간은 북측에 배치해 마당을 중심으로 일상의 동선이 자연스럽게 이어지도록 계획했습니다.</p>
-            <p class="card-note">채광 · 프라이버시 · 외부 공간의 연결</p>
-          </article>
-          <article class="approach-card">
-            <span class="card-number">A — 02</span>
-            <h3>빌딩 코드 적용</h3>
-            <p>주거지역의 건폐율·용적률과 대지 안의 공지, 일조 관련 높이 제한을 설계 검토 항목으로 설정했습니다. 피난·채광·환기 기준을 평면 계획과 함께 검토하며 실제 인허가 단계에서 관할 지역의 최신 조례 확인이 필요하도록 명시했습니다.</p>
-            <p class="card-note">법규 검토 항목 · 계획 단계 기준</p>
-          </article>
-          <aside class="project-facts">
-            <p class="eyebrow">PROJECT DATA</p>
-            <dl>
-              <div><dt>프로젝트</dt><dd>단독주택 계획안</dd></div>
-              <div><dt>대지 규모</dt><dd>약 432 m²</dd></div>
-              <div><dt>건축 규모</dt><dd>지상 1층</dd></div>
-              <div><dt>설계 접근</dt><dd>대지 조건 기반</dd></div>
-            </dl>
-            <p class="disclaimer">본 페이지의 법규 내용은 설계 개념을 설명하기 위한 참고 사항이며, 실제 적용 전 최신 법령과 관할 지자체 조례를 확인해야 합니다.</p>
-          </aside>
-        </div>
+        </article>
+
+        <article class="project-detail" id="house-b" aria-labelledby="house-b-title">
+          <div class="detail-heading"><div><p class="eyebrow">HOUSE</p><h3 id="house-b-title">House B</h3></div><p>프로젝트 소개를 입력해 주세요.</p></div>
+          <div class="stage-grid">
+            <section class="stage-card"><span>01</span><h4>기획</h4><div class="image-placeholder stage-image" role="img" aria-label="House B 기획 이미지 자리"><span class="placeholder-label">기획 이미지</span></div><p>기획 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>02</span><h4>디자인</h4><div class="image-placeholder stage-image" role="img" aria-label="House B 디자인 이미지 자리"><span class="placeholder-label">디자인 이미지</span></div><p>디자인 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>03</span><h4>설계</h4><div class="image-placeholder stage-image" role="img" aria-label="House B 설계 이미지 자리"><span class="placeholder-label">설계 이미지</span></div><p>설계 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>04</span><h4>시공</h4><div class="image-placeholder stage-image" role="img" aria-label="House B 시공 이미지 자리"><span class="placeholder-label">시공 이미지</span></div><p>시공 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>05</span><h4>완공</h4><div class="image-placeholder stage-image" role="img" aria-label="House B 완공 이미지 자리"><span class="placeholder-label">완공 이미지</span></div><p>완공 내용을 입력해 주세요.</p></section>
+          </div>
+        </article>
+
+        <article class="project-detail" id="commercial-a" aria-labelledby="commercial-a-title">
+          <div class="detail-heading"><div><p class="eyebrow">COMMERCIAL</p><h3 id="commercial-a-title">Commercial A</h3></div><p>프로젝트 소개를 입력해 주세요.</p></div>
+          <div class="stage-grid">
+            <section class="stage-card"><span>01</span><h4>기획</h4><div class="image-placeholder stage-image" role="img" aria-label="Commercial A 기획 이미지 자리"><span class="placeholder-label">기획 이미지</span></div><p>기획 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>02</span><h4>디자인</h4><div class="image-placeholder stage-image" role="img" aria-label="Commercial A 디자인 이미지 자리"><span class="placeholder-label">디자인 이미지</span></div><p>디자인 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>03</span><h4>설계</h4><div class="image-placeholder stage-image" role="img" aria-label="Commercial A 설계 이미지 자리"><span class="placeholder-label">설계 이미지</span></div><p>설계 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>04</span><h4>시공</h4><div class="image-placeholder stage-image" role="img" aria-label="Commercial A 시공 이미지 자리"><span class="placeholder-label">시공 이미지</span></div><p>시공 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>05</span><h4>완공</h4><div class="image-placeholder stage-image" role="img" aria-label="Commercial A 완공 이미지 자리"><span class="placeholder-label">완공 이미지</span></div><p>완공 내용을 입력해 주세요.</p></section>
+          </div>
+        </article>
+
+        <article class="project-detail" id="commercial-b" aria-labelledby="commercial-b-title">
+          <div class="detail-heading"><div><p class="eyebrow">COMMERCIAL</p><h3 id="commercial-b-title">Commercial B</h3></div><p>프로젝트 소개를 입력해 주세요.</p></div>
+          <div class="stage-grid">
+            <section class="stage-card"><span>01</span><h4>기획</h4><div class="image-placeholder stage-image" role="img" aria-label="Commercial B 기획 이미지 자리"><span class="placeholder-label">기획 이미지</span></div><p>기획 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>02</span><h4>디자인</h4><div class="image-placeholder stage-image" role="img" aria-label="Commercial B 디자인 이미지 자리"><span class="placeholder-label">디자인 이미지</span></div><p>디자인 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>03</span><h4>설계</h4><div class="image-placeholder stage-image" role="img" aria-label="Commercial B 설계 이미지 자리"><span class="placeholder-label">설계 이미지</span></div><p>설계 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>04</span><h4>시공</h4><div class="image-placeholder stage-image" role="img" aria-label="Commercial B 시공 이미지 자리"><span class="placeholder-label">시공 이미지</span></div><p>시공 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>05</span><h4>완공</h4><div class="image-placeholder stage-image" role="img" aria-label="Commercial B 완공 이미지 자리"><span class="placeholder-label">완공 이미지</span></div><p>완공 내용을 입력해 주세요.</p></section>
+          </div>
+        </article>
+
+        <article class="project-detail" id="public-a" aria-labelledby="public-a-title">
+          <div class="detail-heading"><div><p class="eyebrow">PUBLIC</p><h3 id="public-a-title">Public A</h3></div><p>프로젝트 소개를 입력해 주세요.</p></div>
+          <div class="stage-grid">
+            <section class="stage-card"><span>01</span><h4>기획</h4><div class="image-placeholder stage-image" role="img" aria-label="Public A 기획 이미지 자리"><span class="placeholder-label">기획 이미지</span></div><p>기획 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>02</span><h4>디자인</h4><div class="image-placeholder stage-image" role="img" aria-label="Public A 디자인 이미지 자리"><span class="placeholder-label">디자인 이미지</span></div><p>디자인 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>03</span><h4>설계</h4><div class="image-placeholder stage-image" role="img" aria-label="Public A 설계 이미지 자리"><span class="placeholder-label">설계 이미지</span></div><p>설계 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>04</span><h4>시공</h4><div class="image-placeholder stage-image" role="img" aria-label="Public A 시공 이미지 자리"><span class="placeholder-label">시공 이미지</span></div><p>시공 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>05</span><h4>완공</h4><div class="image-placeholder stage-image" role="img" aria-label="Public A 완공 이미지 자리"><span class="placeholder-label">완공 이미지</span></div><p>완공 내용을 입력해 주세요.</p></section>
+          </div>
+        </article>
+
+        <article class="project-detail" id="public-b" aria-labelledby="public-b-title">
+          <div class="detail-heading"><div><p class="eyebrow">PUBLIC</p><h3 id="public-b-title">Public B</h3></div><p>프로젝트 소개를 입력해 주세요.</p></div>
+          <div class="stage-grid">
+            <section class="stage-card"><span>01</span><h4>기획</h4><div class="image-placeholder stage-image" role="img" aria-label="Public B 기획 이미지 자리"><span class="placeholder-label">기획 이미지</span></div><p>기획 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>02</span><h4>디자인</h4><div class="image-placeholder stage-image" role="img" aria-label="Public B 디자인 이미지 자리"><span class="placeholder-label">디자인 이미지</span></div><p>디자인 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>03</span><h4>설계</h4><div class="image-placeholder stage-image" role="img" aria-label="Public B 설계 이미지 자리"><span class="placeholder-label">설계 이미지</span></div><p>설계 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>04</span><h4>시공</h4><div class="image-placeholder stage-image" role="img" aria-label="Public B 시공 이미지 자리"><span class="placeholder-label">시공 이미지</span></div><p>시공 내용을 입력해 주세요.</p></section>
+            <section class="stage-card"><span>05</span><h4>완공</h4><div class="image-placeholder stage-image" role="img" aria-label="Public B 완공 이미지 자리"><span class="placeholder-label">완공 이미지</span></div><p>완공 내용을 입력해 주세요.</p></section>
+          </div>
+        </article>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <a class="wordmark" href="#top" aria-label="페이지 맨 위로">HA<span>.</span></a>
-      <p>HOUSE A · 건축 포트폴리오</p>
-      <a href="#top">맨 위로 ↑</a>
+    <footer class="site-footer" id="contact">
+      <div class="footer-top">
+        <div><p class="eyebrow">LET'S TALK</p><h2>함께 공간을<br><em>만들어 가요.</em></h2></div>
+        <div class="contact-details">
+          <a href="tel:+820000000000">+82 (0)10-0000-0000</a>
+          <a href="mailto:hello@archidb.com">hello@archidb.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a class="wordmark" href="#top">Archi <span>DB</span></a>
+        <p>© 2025 ARCHI DB. ALL RIGHTS RESERVED.</p>
+        <div class="social-links" aria-label="소셜 미디어">
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-dot" cx="17.7" cy="6.8" r="1"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.2 20.5v-7.7h2.6l.4-3h-3V7.9c0-.9.3-1.5 1.5-1.5h1.6V3.7c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.1H8.3v3h2.6v7.7z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4ZM3.5 10h3v10h-3zM9 10h2.9v1.4h.1c.4-.8 1.4-1.7 3-1.7 3.2 0 3.8 2.1 3.8 4.8V20h-3v-4.9c0-1.2 0-2.7-1.7-2.7s-2 1.3-2 2.6V20H9z"/></svg>
+          </a>
+        </div>
+      </div>
     </footer>
-
-    <div class="lightbox" id="site-plan-view" role="dialog" aria-modal="true" aria-label="배치도 확대 보기">
-      <a class="lightbox-close" href="#gallery" aria-label="확대 보기 닫기">× <span>닫기</span></a>
-      <div class="lightbox-content">
-        <p class="eyebrow">SITE PLAN · 1:200</p>
-        <svg class="drawing drawing--site" viewBox="0 0 900 600" role="img" aria-label="House A 대지 배치도 확대">
-          <rect width="900" height="600" fill="#eeeee9"/><path class="site-road" d="M0 500H900"/>
-          <path class="site-line" d="M125 86H760V486H125Z"/><path class="site-setback" d="M180 140H705V435H180Z"/>
-          <path class="site-house" d="M300 202H585V374H300Z"/><path class="site-courtyard" d="M472 202H585V316H472Z"/>
-          <path class="site-path" d="M410 374V430H500V486M472 316H420V260H300"/>
-          <g class="tree"><circle cx="229" cy="210" r="25"/><circle cx="229" cy="210" r="13"/><circle cx="657" cy="205" r="22"/><circle cx="657" cy="205" r="11"/><circle cx="660" cy="365" r="28"/><circle cx="660" cy="365" r="14"/><circle cx="236" cy="380" r="19"/><circle cx="236" cy="380" r="9"/></g>
-          <g class="fine-line"><path d="M125 520H760M125 512V528M760 512V528M95 86V486M87 86H103M87 486H103M300 178V194M585 178V194M300 186H585"/></g>
-          <g class="plan-label"><text x="400" y="286">HOUSE A</text><text x="508" y="266">COURT</text><text x="421" y="550">대지 경계 · 18.0 m</text><text x="48" y="302" transform="rotate(-90 48 302)">24.0 m</text><text x="708" y="147">북</text><path d="M720 164V119M714 127L720 119L726 127"/></g>
-        </svg>
-      </div>
-    </div>
-
-    <div class="lightbox" id="floor-plan-view" role="dialog" aria-modal="true" aria-label="1층 평면도 확대 보기">
-      <a class="lightbox-close" href="#gallery" aria-label="확대 보기 닫기">× <span>닫기</span></a>
-      <div class="lightbox-content">
-        <p class="eyebrow">FLOOR PLAN · 1:100</p>
-        <svg class="drawing drawing--floor" viewBox="0 0 900 600" role="img" aria-label="House A 1층 평면도 확대">
-          <rect width="900" height="600" fill="#f1f0ec"/><path class="floor-outline" d="M158 117H741V480H158Z"/>
-          <path class="floor-wall" d="M158 117H741V480H158Z"/><path class="floor-wall" d="M500 117V480M158 342H500M500 308H741"/>
-          <path class="floor-wall-light" d="M340 117V342M500 205H741M615 308V480"/>
-          <path class="floor-opening" d="M340 117V169M340 210V256M500 252V294M615 308V354M232 342H284M658 480H704"/>
-          <path class="floor-window" d="M370 117H465M528 117H593M158 244V310M741 157V258M206 480H306"/>
-          <rect class="floor-furniture" x="202" y="160" width="100" height="78" rx="3"/><path class="floor-furniture-line" d="M202 198H302M220 160V180M284 160V180"/>
-          <rect class="floor-furniture" x="371" y="242" width="88" height="56" rx="2"/><path class="floor-furniture-line" d="M371 260H459M388 242V260M442 242V260"/>
-          <rect class="floor-furniture" x="549" y="149" width="65" height="31"/><path class="floor-furniture-line" d="M557 180V190M606 180V190"/>
-          <rect class="floor-furniture" x="653" y="347" width="54" height="88" rx="2"/><path class="floor-furniture-line" d="M653 391H707M211 378H360M211 396H360M211 414H360M211 432H360"/>
-          <path class="floor-door" d="M500 205A47 47 0 0 1 547 252M340 169A41 41 0 0 1 381 210M615 354A46 46 0 0 0 661 308"/>
-          <g class="plan-label"><text x="227" y="277">거실</text><text x="381" y="326">다이닝</text><text x="529" y="237">주방</text><text x="648" y="291">마당</text><text x="185" y="458">침실</text><text x="546" y="438">욕실</text><text x="765" y="300">N</text></g>
-          <path class="north-arrow" d="M778 277V241M772 250L778 241L784 250"/>
-        </svg>
-      </div>
-    </div>
-
-    <div class="lightbox" id="perspective-view" role="dialog" aria-modal="true" aria-label="남서측 투시도 확대 보기">
-      <a class="lightbox-close" href="#gallery" aria-label="확대 보기 닫기">× <span>닫기</span></a>
-      <div class="lightbox-content">
-        <p class="eyebrow">PERSPECTIVE · EXTERIOR</p>
-        <svg class="drawing drawing--view" viewBox="0 0 1200 660" role="img" aria-label="House A 남서측 외관 투시도 확대">
-          <rect width="1200" height="660" fill="#ecece7"/><circle cx="955" cy="112" r="43" fill="#e0ded6"/>
-          <path d="M0 448Q210 424 426 448T850 446T1200 442V660H0Z" fill="#e4e4dd"/>
-          <path d="M160 465L467 263L845 337L538 542Z" fill="#d4d2c9"/><path d="M467 263L467 441L538 542V357Z" fill="#c6c4ba"/>
-          <path d="M467 263L845 337V508L538 542V357Z" fill="#f8f8f5"/><path d="M467 263L758 300V354L467 316Z" fill="#d9d8d1"/>
-          <path d="M467 263L845 337V376L467 302Z" fill="#fbfbf8"/><path d="M594 316L748 346V463L594 478Z" fill="#a9b0a7"/>
-          <path d="M610 330L733 354V445L610 457Z" fill="#c8d0c8"/><path d="M672 342V451" stroke="#f8f8f5" stroke-width="5"/>
-          <path d="M467 316L538 357V542L467 441Z" fill="#f3f2ed"/><path d="M500 369H533V419H500Z" fill="#c6cbc4"/>
-          <path d="M160 465L467 263V282L160 486Z" fill="#bcbab1"/><path d="M467 263L845 337V355L467 282Z" fill="#e6e5df"/>
-          <path d="M518 542L845 508V518L538 552Z" fill="#bcbab1"/><path d="M845 337L889 358V493L845 508Z" fill="#deddd6"/>
-          <path d="M538 552L845 518" stroke="#aaa99f" stroke-width="3"/><path d="M0 530Q178 513 325 529T614 530" fill="none" stroke="#c2c2b9" stroke-width="2"/>
-          <g fill="#b6baae"><circle cx="280" cy="407" r="32"/><circle cx="324" cy="418" r="25"/><circle cx="917" cy="385" r="37"/><circle cx="962" cy="403" r="29"/></g>
-          <g stroke="#aaa99f" stroke-width="3"><path d="M280 436V487M324 441V479M917 418V470M962 429V469"/></g>
-          <path d="M538 357L594 316" stroke="#a9a89f" stroke-width="2"/>
-        </svg>
-      </div>
-    </div>
   </body>
 </html>
