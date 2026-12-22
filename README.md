@@ -1,12 +1,15 @@
-# House A — Case 01
+# Archi DB
 
-한 케이스를 기획부터 완공까지 깊게 다루는 건축 포트폴리오입니다.
-외관 사진 나열이 아니라, 실제 대지와 실제 법규 위에서 설계 판단을 보여주는 기록입니다.
+Architecture portfolio of Jiyoung Kim — Architectural Technology, Mohawk College.
 
-- **Site:** 67 Forster Street, St. Catharines (North End) — 가상 의뢰인 프로젝트
-- **구성:** 01 기획 · 02 계획 · 03 조닝 · 04 디자인 · 05 설계 · 06 시공/견적 · 07 완공 · 08 모션/AI
-- **파일:** `index.html` (본문), `style.css` (디자인), `script.js` (스크롤·태양 궤적·매스 전환·견적 차트), `House-A.md` (케이스 요약)
-- 외부 CDN 없이 순수 HTML/CSS/JS/SVG로 제작했습니다. 매물 사진은 사용하지 않았습니다.
-- AI는 조사 정리, 다이어그램 초안, 모션 구현에 보조 도구로 사용했고, 판단은 설계자 본인의 것입니다.
+## Structure
 
-학습 포트폴리오이며 실제 건축 설계·허가 문서가 아닙니다.
+- `index.html` — home: about, selected works (House, Commercial, Public), project journal, contact
+- `house-a.html` — House A, Case 01: 67 Forster Street, St. Catharines. A hypothetical client project on a real lot, followed from brief to completion
+- `style.css` — site and project-page styles, responsive layout
+- `script.js` — navigation, estimate chart, sun-path slider, plan-to-massing toggle
+- `House-A.md` — Case 01 summary
+
+Built with plain HTML, CSS, JavaScript, and inline SVG. No external dependencies, no listing photographs.
+
+This is a learning portfolio, not an architectural design or permit document.
